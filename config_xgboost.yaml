@@ -1,5 +1,5 @@
 # ---- Change these! ----------------------------------------------------------
-run_name: my_first_xgboost_run   # give your experiment a name
+run_name: xgboost_paul4   # give your experiment a name
 
 # Input features. Remove some and see what happens!
 features:
@@ -15,7 +15,7 @@ features:
   - era5l_wd     # 10 m wind direction (sin/cos encoded)
 
 hyperparameters:
-  n_estimators: 20       # number of trees
+  n_estimators: 500       # number of trees
   max_depth: 6            # maximum depth of each tree
   learning_rate: 0.05
   subsample: 0.8          # fraction of rows used per tree
