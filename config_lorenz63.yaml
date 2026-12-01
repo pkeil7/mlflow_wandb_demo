@@ -1,0 +1,17 @@
+# ---- Change these! ----------------------------------------------------------
+run_name: my_first_lorenz_run   # give your experiment a name
+
+# Lorenz63 parameters (classic chaotic values: sigma=10, rho=28, beta=8/3)
+# Try rho < 24.74 -> the trajectory settles into a fixed point, no chaos!
+model:
+  sigma: 10.0
+  rho: 28.0
+  beta: 2.6667
+
+initial_state: [1.0, 1.0, 1.0]   # x, y, z
+perturbation: 1.0e-8             # twin run starts this far away in x
+
+# ---- Usually no need to change ---------------------------------------------
+dt: 0.01          # time step (RK4)
+n_steps: 5000     # 50 time units
+log_every: 5      # log x, y, z every n steps as curves

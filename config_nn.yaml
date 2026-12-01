@@ -1,0 +1,28 @@
+# ---- Change these! ----------------------------------------------------------
+run_name: my_first_nn_run     # give your experiment a name
+
+# Input features. Remove some and see what happens!
+features:
+  - mod          # CAMS NO2 reanalysis
+  - unixtime     # hours since 1970 (trend)
+  - hour         # hour of day (sin/cos encoded)
+  - daytype      # 0 = weekend/holiday, 1 = weekday
+  - era5_blh     # boundary layer height
+  - era5l_t2m    # 2 m temperature
+  - era5l_sp     # surface pressure
+  - era5l_rh     # relative humidity
+  - era5l_ws     # 10 m wind speed
+  - era5l_wd     # 10 m wind direction (sin/cos encoded)
+
+hyperparameters:
+  hidden_layers: [64, 64]     # neurons per hidden layer
+  dropout: 0.2
+  batchnorm: true
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  batch_size: 512
+  max_epochs: 20
+
+# ---- Usually no need to change ---------------------------------------------
+seed: 42
+device: auto                  # auto | cpu | gpu

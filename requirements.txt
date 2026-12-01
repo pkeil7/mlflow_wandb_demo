@@ -1,0 +1,12 @@
+numpy
+pandas
+xarray
+netCDF4
+matplotlib
+pyyaml
+xgboost
+torch
+lightning
+mlflow
+wandb
+ipykernel
